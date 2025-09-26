@@ -1,0 +1,116 @@
+.top-bar {
+      background-color: #8B4A24;
+      color: white;
+      font-weight: 600;
+      text-align: center;
+      padding: 5px 0;
+    }
+    /* Navbar background */
+    .navbar-custom {
+      background-color: #F7E4B2;
+    }
+    .navbar-custom .nav-link {
+      font-weight: 600;
+      color: black;
+    }
+    .navbar-custom .nav-link:hover {
+      color: #8B4A24;
+    }
+    /* Search bar */
+    .search-box input {
+      border-radius: 20px;
+      border: 1px solid #8B4A24;
+    }
+    .search-box .btn {
+      border-radius: 50%;
+      border: none;
+      background: transparent;
+      color: #8B4A24;
+    }
+    body {
+      background-color: #f8e6b8; /* light beige */
+    }
+    .section-title {
+      text-align: center;
+      font-weight: bold;
+      margin-bottom: 30px;
+      position: relative;
+    }
+    .section-title::after {
+      content: "";
+      width: 60px;
+      height: 2px;
+      background: #8b5d2e;
+      display: block;
+      margin: 10px auto;
+    }
+    .card {
+      border: none;
+      border-radius: 15px;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card img {
+      height: 200px;
+      object-fit: cover;
+    }
+    .price {
+      font-size: 16px;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+    .btn-custom {
+      background-color: #7a6a2c;
+      color: #fff;
+      border-radius: 20px;
+      font-weight: bold;
+      padding: 5px 15px;
+    }
+    .btn-custom:hover {
+      background-color: #5a4b1c;
+      color: #fff;
+    }
+    .footer {
+      background-color: #8B4A24;
+      color: white;
+      padding: 40px 0 10px;
+    }
+    .footer h6 {
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+    .footer a {
+      display: block;
+      color: white;
+      text-decoration: none;
+      margin-bottom: 6px;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+    .footer .social-icons a {
+      font-size: 1.5rem;
+      margin-right: 15px;
+      color: white;
+    }
+    .footer .social-icons a:hover {
+      color: #f7e4b2;
+    }
+    .footer .social-icons{
+      text-align: center;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+    }
+    .footer-bottom {
+      border-top: 1px solid #ddd;
+      margin-top: 20px;
+      padding-top: 10px;
+      text-align: center;
+      font-size: 0.9rem;
+    }

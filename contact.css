@@ -1,0 +1,106 @@
+body {
+      background-color: #f3e0b8;
+      font-family: Arial, sans-serif;
+    }
+
+.top-bar {
+      background-color: #8B4A24;
+      color: white;
+      font-weight: 600;
+      text-align: center;
+      padding: 5px 0;
+    }
+    /* Navbar background */
+    .navbar-custom {
+      background-color: #F7E4B2;
+    }
+    .navbar-custom .nav-link {
+      font-weight: 600;
+      color: black;
+    }
+    .navbar-custom .nav-link:hover {
+      color: #8B4A24;
+    }
+    /* Search bar */
+    .search-box input {
+      border-radius: 20px;
+      border: 1px solid #8B4A24;
+    }
+    .search-box .btn {
+      border-radius: 50%;
+      border: none;
+      background: transparent;
+      color: #8B4A24;
+    }
+     
+     .contact-section {
+     padding: 50px 0;
+ }
+
+ .contact-form input,
+ .contact-form textarea {
+     border: 1px solid #c49d67;
+ }
+
+ .btn-custom {
+     background-color: #7b6a3d;
+     color: white;
+     border-radius: 10px;
+     padding: 8px 30px;
+ }
+
+ .btn-custom:hover {
+     background-color: #5c4f2e;
+ }
+
+ .info-box {
+     border-left: 2px solid #8b6b39;
+     padding-left: 20px;
+ }
+
+ .divider {
+     width: 80px;
+     height: 2px;
+     background: #8b6b39;
+     margin: 10px auto;
+ }
+    .footer {
+      background-color: #8B4A24;
+      color: white;
+      padding: 40px 0 10px;
+    }
+    .footer h6 {
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+    .footer a {
+      display: block;
+      color: white;
+      text-decoration: none;
+      margin-bottom: 6px;
+    }
+    .footer .social-icons{
+      text-align: center;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+    .footer .social-icons a {
+      font-size: 1.5rem;
+      margin-right: 15px;
+      color: white;
+    }
+    .footer .social-icons a:hover {
+      color: #f7e4b2;
+    }
+    .footer-bottom {
+      border-top: 1px solid #ddd;
+      margin-top: 20px;
+      padding-top: 10px;
+      text-align: center;
+      font-size: 0.9rem;
+    }

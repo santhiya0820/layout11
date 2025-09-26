@@ -1,0 +1,145 @@
+body {
+  background-color: #f7e4b2;
+}
+
+.cart-container {
+  background: #f5deb3;
+  border: 2px solid #c7a97b;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 30px auto;
+  max-width: 900px;
+}
+
+.cart-title {
+  font-weight: bold;
+  font-size: 1.8rem;
+}
+
+.cart-item {
+  border-bottom: 2px solid #c7a97b;
+  padding: 15px 0;
+}
+
+.cart-item:last-child {
+  border-bottom: none;
+}
+
+.product-img {
+  width: 160px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.qty-btn {
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+}
+
+.buy-btn {
+  background-color: #6c682d;
+  color: white;
+  border-radius: 20px;
+  padding: 8px 25px;
+  border: none;
+}
+
+.buy-btn:hover {
+  background-color: #504d20;
+}
+
+.continue-btn {
+  background-color: #d8a6a6;
+  color: black;
+  border-radius: 10px;
+  padding: 10px 20px;
+  border: none;
+}
+
+.continue-btn:hover {
+  background-color: #c48c8c;
+}
+
+.remove-link {
+  color: red;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.summary {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Navbar background */
+.navbar-custom {
+  background-color: #F7E4B2;
+}
+
+.navbar-custom .nav-link {
+  font-weight: 600;
+  color: black;
+}
+
+.navbar-custom .nav-link:hover {
+  color: #8B4A24;
+}
+
+/* Search bar */
+.search-box input {
+  border-radius: 20px;
+  border: 1px solid #8B4A24;
+}
+
+.search-box .btn {
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: #8B4A24;
+}
+
+.footer {
+      background-color: #8B4A24;
+      color: white;
+      padding: 40px 0 10px;
+    }
+    .footer h6 {
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+    .footer a {
+      display: block;
+      color: white;
+      text-decoration: none;
+      margin-bottom: 6px;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+    .footer p{
+      text-align: center;
+    }
+    .footer-bottom {
+      border-top: 1px solid #ddd;
+      margin-top: 20px;
+      padding-top: 10px;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+    .footer .social-icons{
+      text-align: center;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+    }
+     footer .social-icons a {
+      color: white;
+      font-size: 22px;
+      margin: 0 10px;
+      transition: 0.3s;
+    }
+    footer .social-icons a:hover {
+      color: #ffcc00;
+    }
